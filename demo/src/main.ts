@@ -33,7 +33,7 @@ import {
   type VocabSnapshot,
   type FrameSession,
 } from '@local-hosting/frames'
-import { composeWords } from '@local-hosting/compose'
+import { composeWords } from '@local-hosting/composer'
 import './style.css'
 
 const log = createLogger('frames-demo')

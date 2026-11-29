@@ -1,6 +1,6 @@
 # `@local-hosting/frames`
 
-CompactFrame codecs: encode/decode frames, expand codes ↔ ids via a shared symbol table. Compose sits upstream (`stack-runtime → local-ai → compose → frames`).
+CompactFrame codecs: encode/decode frames, expand codes ↔ ids via a shared symbol table. Composer sits upstream (`stack-runtime → ai-local → composer → frames`).
 
 The full table syncs on the **fat** pipe. Thin frames carry a **content fingerprint tip** + codes.
 
