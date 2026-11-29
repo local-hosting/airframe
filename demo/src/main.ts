@@ -1,5 +1,5 @@
 import { Buffer } from 'buffer'
-import { createLogger } from '@westlane/pino-blanc/browser'
+import { createLogger } from '@local-hosting/logger/browser'
 import {
   FRAME_ILLOCUTIONS,
   SYMBOL_ACK,
@@ -32,7 +32,7 @@ import {
   type VocabMigration,
   type VocabSnapshot,
   type FrameSession,
-} from '@local-hosting/frames'
+} from '@local-hosting/airframe'
 import { composeWords } from '@local-hosting/composer'
 import './style.css'
 
