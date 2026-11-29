@@ -1,10 +1,10 @@
 {
-  "name": "@local-hosting/frames",
+  "name": "@local-hosting/airframe",
   "packageManager": "yarn@4.18.1",
   "version": "0.1.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/local-hosting/frames.git"
+    "url": "git+https://github.com/local-hosting/airframe.git"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com",
@@ -50,15 +50,15 @@
     "preview": "vite preview --config demo/vite.config.ts"
   },
   "peerDependencies": {
-    "@local-hosting/comms": "0.3.0"
+    "@local-hosting/airlink": "0.3.0"
   },
   "peerDependenciesMeta": {
-    "@local-hosting/comms": {
+    "@local-hosting/airlink": {
       "optional": true
     }
   },
   "devDependencies": {
-    "@local-hosting/comms": "0.3.0",
+    "@local-hosting/airlink": "portal:../airlink",
     "@tailwindcss/vite": "^4.1.17",
     "@types/js-yaml": "^4.0.9",
     "@types/node": "^22.13.10",

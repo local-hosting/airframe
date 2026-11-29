@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { planStack } from '@local-hosting/comms'
+import { planStack } from '@local-hosting/airlink'
 import * as packageRoot from '../src/core.js'
 import { expandCodes, type FrameCodec } from '../src/core.js'
 import { forLink, planFrame } from '../src/link/index.js'

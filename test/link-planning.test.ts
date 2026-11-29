@@ -7,8 +7,8 @@ import {
   isStackCompatible,
   isThinLink as isThin,
   resolveStackDefault as resolveStack,
-} from '@local-hosting/comms'
-import stackRules from '@local-hosting/comms/stack.json' with { type: 'json' }
+} from '@local-hosting/airlink'
+import stackRules from '@local-hosting/airlink/stack.json' with { type: 'json' }
 import { intentToCompact } from '../src/core.js'
 import { encodeThinFrame, forLink, planFrame } from '../src/link/index.js'
 

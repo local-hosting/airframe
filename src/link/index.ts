@@ -11,7 +11,7 @@ import {
   type EffectiveEnvelope,
   type OverlayProfile,
   type PlanStackResult,
-} from '@local-hosting/comms'
+} from '@local-hosting/airlink'
 
 export type EncodePref = 'packed' | 'text'
 
