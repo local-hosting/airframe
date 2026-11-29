@@ -1,4 +1,4 @@
-# Self-contained CI — optional airlink peer for /link
+# Self-contained CI — airlink peer for /link
 name: ci
 on:
   push:
@@ -28,6 +28,12 @@ jobs:
           token: ${{ secrets.LOCAL_HOSTING_REPO_TOKEN }}
           ref: dev
           path: stack/airlink
+      - uses: actions/checkout@v4
+        with:
+          repository: local-hosting/composer
+          token: ${{ secrets.LOCAL_HOSTING_REPO_TOKEN }}
+          ref: dev
+          path: stack/composer
       - uses: actions/setup-node@v4
         with:
           node-version: ${{ env.TOOLCHAIN_NODE }}
