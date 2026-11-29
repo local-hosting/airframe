@@ -11,12 +11,12 @@ permissions:
   packages: write
 
 concurrency:
-  group: frames-publish-${{ github.ref }}
+  group: airframe-publish-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   publish:
-    name: publish @local-hosting/frames
+    name: publish @local-hosting/airframe
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

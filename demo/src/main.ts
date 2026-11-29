@@ -32,11 +32,11 @@ import {
   type VocabMigration,
   type VocabSnapshot,
   type FrameSession,
-} from '@local-hosting/frames'
-import { composeWords } from '@local-hosting/compose'
+} from '@local-hosting/airframe'
+import { composeWords } from '@local-hosting/composer'
 import './style.css'
 
-const log = createLogger('frames-demo')
+const log = createLogger('airframe-demo')
 const loggedHeals = new Set<string>()
 /** Tips already fat-pulled this session (avoid repeat pulls). */
 const healedTips = new Set<string>()

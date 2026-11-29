@@ -1,4 +1,4 @@
-/** Codecs and vocab — no `@local-hosting/comms`. Wire planning: `@local-hosting/frames/link`. */
+/** Codecs and vocab — no `@local-hosting/airlink`. Wire planning: `@local-hosting/airframe/link`. */
 import { ensureFrameDefaults } from './registry/bootstrap.js'
 
 ensureFrameDefaults()
