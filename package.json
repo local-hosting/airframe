@@ -62,7 +62,7 @@
     "@tailwindcss/vite": "^4.1.17",
     "@types/js-yaml": "^4.0.9",
     "@types/node": "^22.13.10",
-    "@westlane/pino-blanc": "github:westlane/pino-blanc#v0.1.5",
+    "@westlane/pino-blanc": "^0.1.7",
     "buffer": "^6.0.3",
     "js-yaml": "^4.1.0",
     "tailwindcss": "^4.1.17",

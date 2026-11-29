@@ -94,7 +94,7 @@ __metadata:
     "@tailwindcss/vite": "npm:^4.1.17"
     "@types/js-yaml": "npm:^4.0.9"
     "@types/node": "npm:^22.13.10"
-    "@westlane/pino-blanc": "github:westlane/pino-blanc#v0.1.5"
+    "@westlane/pino-blanc": "npm:^0.1.7"
     buffer: "npm:^6.0.3"
     js-yaml: "npm:^4.1.0"
     tailwindcss: "npm:^4.1.17"
@@ -502,9 +502,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@westlane/pino-blanc@github:westlane/pino-blanc#v0.1.5":
-  version: 0.1.5
-  resolution: "@westlane/pino-blanc@https://github.com/westlane/pino-blanc.git#commit=ba0afcbf685e3b2d64e8a61bee887599f3b31abf"
+"@westlane/pino-blanc@npm:^0.1.7":
+  version: 0.1.7
+  resolution: "@westlane/pino-blanc@npm:0.1.7::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40westlane%2Fpino-blanc%2F0.1.7%2Fb4ea1161bd4d6561826d285741368ae13503c9da"
   dependencies:
     js-yaml: "npm:^5.4.3"
     pino: "npm:^9.14.0"
@@ -512,14 +512,7 @@ __metadata:
     react: ">=18"
     svelte: ">=4"
     vue: ">=3.3"
-  peerDependenciesMeta:
-    react:
-      optional: true
-    svelte:
-      optional: true
-    vue:
-      optional: true
-  checksum: 10c0/c082a50244e4c60bfcf2e049f2b737d9b5dcce675d3a016e03043f9db5571dbcaff6604ba0d2934e20da97ebf8876324ce4ff562dbd9fa1616c2054d7bca74c2
+  checksum: 10c0/24daa5c5295fcd919f1999aba986041ebabd404637cf203d28354cc22c4b7b77b2a49fdcbc08f637af72fa22bfea32bd989dc3e83e4598c124ef244ad28f69dc
   languageName: node
   linkType: hard
 
