@@ -26,11 +26,13 @@ jobs:
           path: ws
       - uses: actions/checkout@v4
         with:
-          repository: local-hosting/comms
+          repository: local-hosting/airlink
           token: ${{ secrets.LOCAL_HOSTING_REPO_TOKEN }}
           path: ws/comms
       - uses: actions/checkout@v4
         with:
+          repository: local-hosting/airframe
+          token: ${{ secrets.LOCAL_HOSTING_REPO_TOKEN }}
           path: ws/frames
       - uses: actions/checkout@v4
         with:
@@ -72,4 +74,4 @@ jobs:
       - working-directory: ws
         run: yarn bootstrap:stack
       - working-directory: ws
-        run: yarn workspace @local-hosting/frames ci
+        run: yarn workspace @local-hosting/airframe ci
