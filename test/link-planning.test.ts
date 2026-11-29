@@ -94,7 +94,7 @@ const SENSOR_CATALOG_NETWORKS = [
   'machineq',
 ] as const
 
-describe('link planning (comms catalog + frames encode)', () => {
+describe('link planning (airlink catalog + airframe encode)', () => {
   it('covers every sensors catalog technology slug', () => {
     const ids = new Set(listLinks().map((l) => l.id))
     for (const slug of SENSOR_CATALOG_TECH) {
