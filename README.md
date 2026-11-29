@@ -1,14 +1,14 @@
-# `@local-hosting/airframe`
+# `@local-hosting/frames`
 
-CompactFrame codecs: encode/decode frames, expand codes ↔ ids via a shared symbol table. Typical stack: `ai-local → composer → airframe`.
+CompactFrame codecs: encode/decode frames, expand codes ↔ ids via a shared symbol table. Composer sits upstream (`stack-runtime → ai-local → composer → frames`).
 
 The full table syncs on the **fat** pipe. Thin frames carry a **content fingerprint tip** + codes.
 
-**`@local-hosting/airlink` is optional** for this package: the default entry and `./core` are codecs only and install without airlink. For wire budgets + encode preference, add airlink and import **`@local-hosting/airframe/link`** (`planFrame`, `forLink`, `preferEncodeFor`, `encodeThinFrame`).
+**`@local-hosting/comms` is optional** for this package: the default entry and `./core` are codecs only and install without comms. For wire budgets + encode preference, add comms and import **`@local-hosting/frames/link`** (`planFrame`, `forLink`, `preferEncodeFor`, `encodeThinFrame`).
 
 ## Browser demo
 
-From this repo: `yarn dev` (wire notebook demo).
+From repo root: `yarn demo` (runs `yarn workspace @local-hosting/frames dev`).
 
 ## Usage
 
@@ -18,21 +18,21 @@ import {
   createVocabStore,
   expandWithStore,
   intentToCompact,
-} from '@local-hosting/airframe'
+} from '@local-hosting/frames'
 ```
 
 ```ts
-// optional — requires `@local-hosting/airlink` alongside airframe:
-import { planFrame, forLink } from '@local-hosting/airframe/link'
+// optional — requires `@local-hosting/comms` alongside frames:
+import { planFrame, forLink } from '@local-hosting/frames/link'
 ```
 
-`@local-hosting/airframe` and `@local-hosting/airframe/core` resolve to the same `core` module.
+`@local-hosting/frames` and `@local-hosting/frames/core` resolve to the same `core` module.
 
 ## Commands
 
 ```bash
-yarn typecheck
-yarn test
-yarn build
-yarn dev
+yarn workspace @local-hosting/frames typecheck
+yarn workspace @local-hosting/frames test
+yarn workspace @local-hosting/frames build
+yarn workspace @local-hosting/frames dev
 ```

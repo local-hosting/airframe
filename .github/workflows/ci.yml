@@ -1,8 +1,8 @@
-# Self-contained CI — portal siblings under stack/
+# Self-contained CI — airlink peer for /link
 name: ci
 on:
   push:
-    branches: [main]
+    branches: [main, dev]
   pull_request:
 
 permissions:
@@ -26,22 +26,28 @@ jobs:
         with:
           repository: local-hosting/airlink
           token: ${{ secrets.LOCAL_HOSTING_REPO_TOKEN }}
-          ref: main
+          ref: dev
           path: stack/airlink
+      - uses: actions/checkout@v4
+        with:
+          repository: local-hosting/composer
+          token: ${{ secrets.LOCAL_HOSTING_REPO_TOKEN }}
+          ref: dev
+          path: stack/composer
       - uses: actions/setup-node@v4
         with:
           node-version: ${{ env.TOOLCHAIN_NODE }}
       - name: Enable Yarn
         run: corepack enable && corepack prepare yarn@${{ env.TOOLCHAIN_YARN }} --activate
-      - name: Build airlink
-        working-directory: stack/airlink
+      - working-directory: stack/airlink
         run: yarn install --immutable
-      - name: Build airlink dist
-        working-directory: stack/airlink
+      - working-directory: stack/airlink
         env:
           YARN_ENABLE_SCRIPTS: "true"
         run: yarn build
       - working-directory: stack/airframe
         run: yarn install --immutable
       - working-directory: stack/airframe
+        env:
+          YARN_ENABLE_SCRIPTS: "true"
         run: yarn ci
