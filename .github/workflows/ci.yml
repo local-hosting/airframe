@@ -26,6 +26,10 @@ jobs:
           path: local-hosting/airlink
       - uses: actions/checkout@v4
         with:
+          repository: local-hosting/composer
+          path: local-hosting/composer
+      - uses: actions/checkout@v4
+        with:
           repository: local-hosting/logger
           path: local-hosting/logger
       - uses: actions/setup-node@v4
