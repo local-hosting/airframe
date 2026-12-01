@@ -12,6 +12,6 @@ export default defineConfig({
     global: 'globalThis',
   },
   optimizeDeps: {
-    include: ['buffer', '@westlane/pino-blanc/browser'],
+    include: ['buffer', '@local-hosting/logger/browser'],
   },
 })
